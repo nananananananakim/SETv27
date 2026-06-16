@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SET v.27 — Tote Bags / Na Kim · LOOM</title>
+
+<!-- ============ FONTS: Garamond Premier Pro ============ -->
+<link rel="stylesheet" href="https://use.typekit.net/dpp1ztx.css">
+<style>
+<style>
+  :root{
+    --paper:#ffffff;
+    --ink:#000000;
+    --ink-soft:#000000;
+    --line:transparent;
+    --accent:#000000;
+    --accent-2:#000000;
+    --pad: clamp(20px, 5vw, 64px);
+    --serif:"garamond-premier-pro","Garamond Premier Pro","EB Garamond",Garamond,"Adobe Garamond Pro",Georgia,"Times New Roman",serif;
+    --sans:"Helvetica Neue",Arial,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--serif);
+    font-weight:600;
+    line-height:1.42;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 var(--pad)}
+
+  /* ---------- hero slideshow ---------- */
+  .stage{
+    position:relative;
+    width:100%;
+    aspect-ratio:3/4;
+    max-height:78vh;
+    margin:0 auto;
+    background:var(--paper);
+    overflow:hidden;
+  }
+  .stage img{
+    position:absolute;inset:0;
+    width:100%;height:100%;
+    object-fit:contain;
+    opacity:0;
+    transition:opacity 900ms ease;
+  }
+  .stage img.show{opacity:1}
+  .tag{
+    position:absolute;left:0;bottom:0;
+    font-family:var(--sans);font-weight:600;
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+    padding:8px 12px;
+    color:var(--ink);
+    background:var(--paper);
+  }
+  .tag b{color:var(--accent);font-weight:600}
+
+  /* ---------- masthead ---------- */
+  header{padding:calc(var(--pad)*.9) 0 calc(var(--pad)*.4)}
+  h1{
+    font-size:clamp(40px,11vw,76px);
+    font-weight:600;
+    letter-spacing:-.01em;
+    line-height:1.0;
+  }
+  h1 em{font-style:italic}
+  h1 .v{color:var(--accent);font-style:italic}
+  .sub{
+    margin-top:14px;
+    font-style:italic;
+    font-size:clamp(16px,4.2vw,20px);
+    color:var(--ink-soft);
+  }
+
+  /* ---------- sections ---------- */
+  section{padding:calc(var(--pad)*.7) 0}
+  .eyebrow{
+    font-family:var(--sans);font-weight:600;
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--accent);
+    margin-bottom:14px;
+  }
+  h2{font-size:clamp(26px,6.5vw,38px);font-weight:600;font-style:italic;margin-bottom:14px;letter-spacing:-.005em;line-height:1.08}
+  p{font-size:clamp(17px,4.4vw,20px);color:var(--ink);margin-bottom:14px;max-width:58ch;line-height:1.46}
+  p + p{margin-top:0}
+
+  /* flow arrow between the three project layers */
+  .flow{
+    display:flex;flex-wrap:wrap;gap:8px;align-items:center;
+    font-family:var(--sans);font-weight:600;
+    font-size:11px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--ink-soft);
+    margin-bottom:calc(var(--pad)*.5);
+  }
+  .flow span{white-space:nowrap}
+  .flow i{color:var(--accent);font-style:normal}
+
+  /* credits */
+  .credits div{
+    display:flex;justify-content:space-between;gap:16px;
+    padding:12px 0;
+    font-size:17px;
+  }
+  .credits div:last-child{border-bottom:0}
+  .credits .role{color:var(--ink-soft);font-style:italic}
+  .credits .name{text-align:right;font-weight:600}
+
+  /* BYO event highlight */
+  .byo{
+    background:var(--paper);color:var(--ink);
+    margin-top:calc(var(--pad)*.4);
+  }
+  .byo .eyebrow{color:var(--accent)}
+  .byo p{color:var(--ink)}
+  .byo .price{color:var(--accent);font-weight:600}
+  .byo .when{
+    margin-top:10px;font-family:var(--sans);font-weight:600;
+    font-size:12px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--ink);
+  }
+
+  footer{
+    padding:calc(var(--pad)*.8) 0 calc(var(--pad));
+    font-family:var(--sans);font-weight:600;
+    font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--ink-soft);
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    .stage img{transition:none}
+  }
+</style>
+</head>
+<body>
+
+  <div class="stage" id="stage" aria-label="Tote bags, before and after silkscreen printing">
+    <span class="tag" id="tag"><b>Before</b></span>
+  </div>
+
+  <div class="wrap">
+    <header>
+      <h1>SET <span class="v">v.27</span><br><em>Misreading Shapes</em></h1>
+      <div class="sub">Secondhand totes, reprinted. Na Kim / LOOM at Miss Read 2026.</div>
+    </header>
+
+    <div class="flow">
+      <span><i>Tote bags</i></span>
+      <span>→ Miss Read identity</span>
+      <span>→ SET</span>
+    </div>
+
+    <section>
+      <div class="eyebrow">The tote bags</div>
+      <h2>Old bags, brought back</h2>
+      <p>These tote bags are secondhand. Each one was already used, already carried, then collected and given a new life through silkscreen printing.</p>
+      <p>Rather than producing new bags, this project brings old ones back into circulation. Every bag is different, so no two prints are the same.</p>
+    </section>
+
+    <section>
+      <div class="eyebrow">The identity</div>
+      <h2>Letters that misread</h2>
+      <p>The print is the visual identity of Miss Read 2026, designed by Na Kim. The letters M, I, S, R, E, A, D are broken down into simple shapes. One shape can be read as more than one letter, so the same forms shift between reading and misreading.</p>
+      <p>Since the name Miss Read already plays on misreading, the identity lets form and letter stay loose, never fixed to one meaning.</p>
+    </section>
+
+    <section>
+      <div class="eyebrow">SET</div>
+      <h2>A project in its 27th form</h2>
+      <p>The identity is the 27th version of SET, an ongoing project by Na Kim that began as a book in 2015. SET sorts graphic work by shape and color instead of by its original use, then rearranges those pieces into something new.</p>
+      <p>It has appeared as books, walls, and installations. With these bags, SET moves into a new form, one you can carry.</p>
+    </section>
+
+    <section class="credits">
+      <div class="eyebrow" style="margin-bottom:16px">Made with</div>
+      <div><span class="role">In collaboration with</span><span class="name">Studio Maus</span></div>
+      <div><span class="role">Project by</span><span class="name">Na Kim / LOOM</span></div>
+      <div><span class="role">Printing</span><span class="name">[ printer ]</span></div>
+    </section>
+
+    <section class="byo">
+      <div class="eyebrow">At the fair</div>
+      <h2>Bring your own</h2>
+      <p>Bring a t-shirt, bag, or anything you'd like printed. For <span class="price">10 €</span> we'll silkscreen the identity onto it on the spot.</p>
+      <div class="when">[ Day · Time ]</div>
+    </section>
+
+    <footer>
+      Na Kim · LOOM — Berlin / Seoul · 2026
+    </footer>
+  </div>
+
+<script>
+  // Slideshow config: list each pair's filename here.
+  // Files live in images/before/NN.jpg and images/after/NN.jpg
+  const PAIRS = ["01.jpg","02.jpg","03.jpg"];
+
+  const stage = document.getElementById('stage');
+  const tag = document.getElementById('tag');
+  let layers = [];
+
+  // build two stacked <img> we crossfade between
+  function makeImg(src){
+    const im = document.createElement('img');
+    im.src = src; im.alt = "";
+    stage.insertBefore(im, tag);
+    return im;
+  }
+
+  // sequence: before -> after (hold) -> next before -> after ...
+  const seq = [];
+  PAIRS.forEach(name=>{
+    seq.push({src:"images/before/"+name, label:"Before"});
+    seq.push({src:"images/after/"+name,  label:"After"});
+  });
+
+  let idx = 0, cur = null;
+  function step(){
+    const item = seq[idx];
+    const im = makeImg(item.src);
+    // force reflow then show
+    void im.offsetWidth;
+    im.classList.add('show');
+    tag.innerHTML = "<b>"+item.label+"</b>";
+    if(cur){
+      const old = cur;
+      old.classList.remove('show');
+      setTimeout(()=>old.remove(), 1000);
+    }
+    cur = im;
+    idx = (idx+1) % seq.length;
+    // 'after' frames hold a touch longer
+    const hold = item.label==="After" ? 2600 : 1800;
+    setTimeout(step, hold);
+  }
+  // preload then start
+  let loaded = 0;
+  seq.forEach(s=>{ const p=new Image(); p.onload=()=>{}; p.src=s.src; });
+  step();
+</script>
+</body>
+</html>
